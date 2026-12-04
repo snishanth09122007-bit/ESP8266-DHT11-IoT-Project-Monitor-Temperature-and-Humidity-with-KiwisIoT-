@@ -34,7 +34,7 @@ A real-time motion monitoring system using a **PIR sensor**, **ESP8266 NodeMCU**
 | OUT | D7 |
 
 ## circuit diagram
-<img width="573" height="445" alt="image" src="https://github.com/user-attachments/assets/3752ebc4-ede0-4d6b-b0d5-0b371f846f62" />
+<img width="573" height="445" alt="image" src="https://github.com/user-attachments/assets/0aa9c26d-40c1-4c8b-b197-1c56e83aea99" />
 
 ## Technologies Used
 
